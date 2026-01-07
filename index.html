@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>For You ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- =========================
+       SECTION 1: LOVE SLOT MACHINE
+       ========================= -->
+  <section id="slot-machine" class="section candy-pop">
+    <h1>Why I Love You</h1>
+
+    <div class="machine">
+      <div class="reel" id="reel-1">I Love</div>
+      <div class="reel" id="reel-2">your smile</div>
+      <div class="reel" id="reel-3">because it makes everything better</div>
+    </div>
+
+    <button id="spin-btn" type="button">Spin</button>
+  </section>
+
+  <!-- =========================
+       SECTION 2: INSTANT HAPPINESS
+       ========================= -->
+  <section id="instant-happiness" class="section minimalist">
+    <h1>Click for a Smile</h1>
+
+    <button id="happy-btn" type="button">Click Me</button>
+
+    <p id="happy-output" aria-live="polite"> ❤️</p>
+  </section>
+
+  <!-- =========================
+       SECTION 3: OPEN WHEN LETTERS
+       ========================= -->
+  <section id="open-when" class="section classic-romance">
+    <h1>Open When…</h1>
+
+    <div class="letters-grid">
+      <div class="envelope" data-letter="angry">
+        <span>Open when you’re angry at me</span>
+      </div>
+
+      <div class="envelope" data-letter="miss">
+        <span>Open when you miss me</span>
+      </div>
+
+      <div class="envelope" data-letter="sad">
+        <span>Open when you’re sad</span>
+      </div>
+
+      <div class="envelope" data-letter="need">
+        <span>Open when you need reassurance</span>
+      </div>
+    </div>
+
+    <div id="letter-content" class="letter-content" aria-live="polite"></div>
+  </section>
+
+  <!-- =========================
+       SECTION 4: LOVE METER
+       ========================= -->
+  <section id="love-meter" class="section candy-pop">
+    <h1>How Much Do I Love You?</h1>
+
+    <div class="meter">
+      <div class="meter-fill" id="meter-fill"></div>
+    </div>
+
+    <button id="meter-btn" type="button">Check</button>
+  </section>
+
+  <!-- =========================
+       FOOTER (NO BLACK GAP)
+       ========================= -->
+  <footer>
+    <p>Made with intention.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
